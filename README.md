@@ -67,6 +67,15 @@ Agenda de barbearia com horários sem sobreposição, autenticação por e-mail 
 
 [Como rodar e testar](https://github.com/GuiNascimento77/hora-marcada#readme) · [Código](https://github.com/GuiNascimento77/hora-marcada)
 
+### 🧳 [Rotas](https://github.com/GuiNascimento77/rotas)
+`TypeScript` · `React` · `Bun` · `Hono/oRPC`
+
+Assistente de viagens em português que monta um roteiro com atrações e permite comparar totais de hospedagem com um teto opcional.
+
+**Destaque:** o planejamento não exige chave de API. A consulta de atrações usa OpenStreetMap com a Wikipédia como alternativa, e o teto pode ser editado sem perder o roteiro nem os valores anotados.
+
+[Como rodar e ver as telas](https://github.com/GuiNascimento77/rotas#readme) · [Código](https://github.com/GuiNascimento77/rotas) · [Roadmap](https://github.com/GuiNascimento77/rotas/blob/main/docs/roadmap.md)
+
 ### 📅 [Reservas API](https://github.com/GuiNascimento77/reservas-api)
 `TypeScript` · `Bun` · `Hono` · `Drizzle` · `PostgreSQL`
 
@@ -128,3 +137,4 @@ CLI que calcula o lucro líquido estimado de entregadores, com custo por km, met
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:B33A12&height=120&section=footer" width="100%" alt="Rodapé"/>
 </div>
+
